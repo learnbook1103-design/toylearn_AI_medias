@@ -1,0 +1,3 @@
+```
+A spooky Halloween night scene in digital illustration style. A full moon glows in the sky with an orange and red gradient background. A silhouette of a witch flies across the moon on a broomstick, her hair and cloak flowing in the wind. Bats with glowing eyes fly around the clouds. On the ground, creepy jack-o'-lanterns glow with sinister carved faces, surrounded by tall grass and glowing eyes peering out from the darkness. On the right side, a twisted bare tree with a spider web stretches into the scene, creating a haunting atmosphere. High contrast, detailed shadows, Halloween theme.
+```

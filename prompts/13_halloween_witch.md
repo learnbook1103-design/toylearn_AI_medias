@@ -1,0 +1,3 @@
+```
+A Halloween-themed sky with harmonious red and orange colors, a witch's shadow flying in the sky on a broom that obscures the bright moon, three Jack-o'-lantern shadows embroidered on the ground, triangular eyes similar to those of jack-o'-lanterns glowing orange, a tree shadow with an eerie-looking tip on the right that is bent in a strange way (like a finger), no leaves but spider webs on the branches, shadows of several bats flying in a row, illustration style
+```
